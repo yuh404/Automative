@@ -1,0 +1,11 @@
+../Core/Src/main.c:778:6:StartTask02	24	static
+../Core/Src/main.c:328:6:SystemClock_Config	72	static,ignoring_inline_asm
+../Core/Src/main.c:204:5:main	88	static,ignoring_inline_asm
+../Core/Src/main.c:556:6:HAL_GPIO_EXTI_Callback	8	static
+../Core/Src/main.c:574:6:HAL_UARTEx_RxEventCallback	16	static
+../Core/Src/main.c:604:6:HAL_UART_ErrorCallback	8	static
+../Core/Src/main.c:614:7:encoder_GetSpeed_x1	24	static
+../Core/Src/main.c:637:6:StartDefaultTask	48	static,ignoring_inline_asm
+../Core/Src/main.c:623:6:encoder_Init_x1	0	static
+../Core/Src/main.c:806:6:HAL_TIM_PeriodElapsedCallback	0	static
+../Core/Src/main.c:824:6:Error_Handler	0	static,ignoring_inline_asm
